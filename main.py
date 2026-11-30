@@ -1,10 +1,10 @@
 #!/usr/bin/env python3
 """Write the entry image to entry.png.
 
-Entry for make.fun's "Cutest Cat Picture Showdown": an AI-generated kitten
-portrait created for this competition, shipped in this repository as cat.png
-(1024x683 PNG, under the 1 MiB and 1024x1024 gate). Deterministic: a fixed
-file copy, no network, no randomness, no clock.
+Entry for make.fun's "Cutest Cat Picture Showdown": an AI-generated
+kitten portrait created for this competition, shipped in this
+repository as cat.png (1024x683 PNG, under the 1 MiB / 1024x1024 gate).
+Deterministic: a fixed file copy, no network, no randomness, no clock.
 """
 import os
 from pathlib import Path
