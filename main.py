@@ -13,8 +13,16 @@ MAX_BYTES = 1_048_576
 PNG_MAGIC = b"\x89PNG\r\n\x1a\n"
 
 
+def load_image() -> bytes:
+    """Read the shipped portrait and return its bytes for entry.png."""
+    raw = (Path(__file__).parent / "cat.png").read_bytes()
+    if len(raw) < 8:
+        raise ValueError("cat.png is truncated")
+    return raw
+
+
 def main() -> None:
-    data = (Path(__file__).parent / "cat.png").read_bytes()
+    data = load_image()
     if not data.startswith(PNG_MAGIC):
         raise ValueError("cat.png is not a PNG")
     if len(data) > MAX_BYTES:
